@@ -1,0 +1,6 @@
+{
+  "name": "Lexicon",
+  "description": "Minimalist Notion-inspired English-to-English vocabulary studio with active-recall flashcards and AI context reading feed.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
